@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/TheDev20/TheDev20/main/header.svg" width="100%" alt="Karim Emad Eldin - Terminal Header" />
-</p>
 
 # Karim Emad Eldin
 
